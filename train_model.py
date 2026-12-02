@@ -11,8 +11,9 @@ from sklearn.pipeline import Pipeline
 from sklearn.metrics import recall_score, precision_score
 
 # Select dataset
-data_file = sys.argv[1] if len(sys.argv) > 1 else "fake_data.csv"
+# data_file = sys.argv[1] if len(sys.argv) > 1 else "fake_data.csv"
 
+data_file = "ai4i2020.csv"
 df = pd.read_csv(data_file)
 
 # Input features
