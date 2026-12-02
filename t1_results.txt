@@ -1,0 +1,16 @@
+Data source: ai4i2020.csv
+Threshold: 0.50
+Recall: 0.6765
+Precision: 0.7541
+
+Threshold: 0.40
+Recall: 0.7353
+Precision: 0.5747
+
+Threshold: 0.30
+Recall: 0.8382
+Precision: 0.5000
+
+Threshold: 0.20
+Recall: 0.8676
+Precision: 0.3758
