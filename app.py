@@ -14,7 +14,7 @@ model = joblib.load("model.joblib")
 # st.write(model)
 
 #Slider range 
-machine_type = st.selectbox("Machine Type", ["L", "M", "H"])
+machine_type = st.selectbox("Machine Type", ["Low quality variant [L]", "Medium quality variant [M]", "High quality variant [H]"])
 
 st.subheader("Sensor Readings")
 with st.expander("Manual Sensor Entry"):
@@ -75,6 +75,11 @@ if notes:
         st.write("-", n)
 else:
     st.write("No single reading is unusually high.")
+
+st.write(
+    "An unusual reading does not necessarily imply imminent failure. "
+    "The prediction is based on all sensor values together."
+)
 
 with st.expander("What does the model pay attention to overall?"):
     rf = model.named_steps["classifier"]
