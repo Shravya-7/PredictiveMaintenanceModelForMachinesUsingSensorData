@@ -129,9 +129,23 @@ Documentation, README, presentation, and demo video
 
 ## Model Performance
 
-To be updated after final model evaluation by T1.
+- Dataset Source: AI4I 2020 Predictive Maintenance Dataset (ai4i2020.csv)
 
-- Precision: Pending
-- Recall: Pending
-- Dataset Source: Pending
+### Thresholds Evaluated
 
+- 0.50
+- 0.40
+- 0.30
+- 0.20
+
+### Model Used
+
+- Random Forest Classifier
+- 100 Estimators
+- Class Weight: Balanced
+- Random State: 42
+
+### Evaluation Metrics
+
+- Precision: To be updated
+- Recall: To be updated
