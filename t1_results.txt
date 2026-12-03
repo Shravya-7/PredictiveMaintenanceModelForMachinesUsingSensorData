@@ -1,16 +1,58 @@
-Data source: ai4i2020.csv
-Threshold: 0.50
-Recall: 0.6765
-Precision: 0.7541
+MACHINE FAILURE PREDICTION - MODEL RESULTS
+===========================================
 
-Threshold: 0.40
-Recall: 0.7353
-Precision: 0.5747
+Dataset: AI4I 2020 (ai4i2020.csv)
+Model: Random Forest Classifier
 
-Threshold: 0.30
-Recall: 0.8382
-Precision: 0.5000
+UNDERSTANDING THE RESULTS
+-------------------------
 
-Threshold: 0.20
-Recall: 0.8676
-Precision: 0.3758
+Threshold:
+The minimum failure probability required to
+classify a machine as at risk.
+
+Recall:
+How many actual machine failures the model
+successfully detects.
+
+Precision:
+How many of the failures predicted by the model
+were actually failures.
+
+MODEL PERFORMANCE
+-----------------
+
+1. Threshold: 0.50
+   Recall: 67.65%
+   Precision: 75.41%
+   Meaning: More conservative predictions with
+   fewer false alarms.
+
+2. Threshold: 0.40
+   Recall: 73.53%
+   Precision: 57.47%
+   Meaning: Detects more failures but produces
+   more false alarms.
+
+3. Threshold: 0.30
+   Recall: 83.82%
+   Precision: 50.00%
+   Meaning: A reasonable balance between
+   detecting failures and false alarms.
+
+4. Threshold: 0.20
+   Recall: 86.76%
+   Precision: 37.58%
+   Meaning: Detects the most failures among
+   these four settings, but produces more
+   false alarms.
+
+CONCLUSION
+----------
+
+The 0.30 threshold is recommended as a starting
+point for the project because it provides
+83.82% recall and 50.00% precision.
+
+The final threshold should be agreed upon
+with the application and helper-function teams.
