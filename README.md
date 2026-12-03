@@ -145,7 +145,28 @@ Documentation, README, presentation, and demo video
 - Class Weight: Balanced
 - Random State: 42
 
-### Evaluation Metrics
+## Model Performance
 
-- Precision: To be updated
-- Recall: To be updated
+### Dataset Source
+
+- AI4I 2020 Predictive Maintenance Dataset (ai4i2020.csv)
+
+### Thresholds Evaluated
+
+| Threshold | Recall | Precision |
+|------------|---------|-----------|
+| 0.50 | 0.6765 | 0.7541 |
+| 0.40 | 0.7353 | 0.5747 |
+| 0.30 | 0.8382 | 0.5000 |
+| 0.20 | 0.8676 | 0.3758 |
+
+### Selected Model
+
+- Random Forest Classifier
+- 100 Estimators
+- Class Weight: Balanced
+- Random State: 42
+
+### Observation
+
+As the threshold decreases, recall increases while precision decreases. A threshold of 0.50 provides the highest precision, while a threshold of 0.20 provides the highest recall.
