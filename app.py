@@ -2,10 +2,9 @@
 import streamlit as st
 import pandas as pd
 import joblib
-import train_model
-from train_model import df
 from Logic import risk_label, suggested_action, high_readings
 
+df = pd.read_csv("ai4i2020.csv")
 st.set_page_config(page_title="Machine Risk Checker")
 st.title("Machine Failure Risk Checker")
 st.write("Set the sensor readings to see how risky this machine is.")
